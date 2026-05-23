@@ -8,7 +8,7 @@ on:
 jobs:
   ci-checks:
     runs-on: ubuntu-latest
-    
+
     permissions:
       contents: read
       issues: read
@@ -22,7 +22,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v5
         with:
-          node-version: "22"
+          node-version: '22'
 
       - name: Install dependencies
         run: npm ci
@@ -42,4 +42,4 @@ jobs:
         uses: EnricoMi/publish-unit-test-result-action@v2
         if: always()
         with:
-          files: "reports/vitest-junit.xml"
+          files: 'reports/vitest-junit.xml'
